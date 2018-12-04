@@ -16,7 +16,7 @@ android:layout_width="wrap_content"
 android:layout_height="wrap_content"/>
 ```
 
-To create a determinate progress bar you would use this code:
+If you know the amount your progress bar has reached and you want to create a determinate progress bar you would use this code:
 
 ```XML
 <ProgressBar
@@ -24,7 +24,7 @@ To create a determinate progress bar you would use this code:
       style="@android:style/Widget.ProgressBar.Horizontal"
       android:layout_width="wrap_content"
       android:layout_height="wrap_content"
-      android:progress="25"/>
+      android:progress="31"/>
 ```
 
 
