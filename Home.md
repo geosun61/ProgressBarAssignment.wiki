@@ -106,12 +106,13 @@ The minimum value will be set to 20.
 
 **Example:**
 
-`ProgressBar progressBar;`
-`int progress= 20;`
+```Java
+ProgressBar progressBar;
+int progress= 20;`
 
-`progressBar = (ProgressBar) findViewbyId(R.id.progressBar);`
-
-`progressBar.setProgress(min);`
+progressBar = (ProgressBar) findViewbyId(R.id.progressBar);
+progressBar.setProgress(min);
+```
 
 The overall progress of the progressBar will be set to 20.
 
@@ -123,11 +124,12 @@ The overall progress of the progressBar will be set to 20.
 
 **Example:**
 
-`ProgressBar progressBar;`
+```Java
+ProgressBar progressBar;
 
-`progressBar = (ProgressBar) findViewbyId(R.id.progressBar);`
-
-`progressBar.getProgress();`
+progressBar = (ProgressBar) findViewbyId(R.id.progressBar);
+progressBar.getProgress();
+```
 
 The current progress of the progressBar will be returned.
 
@@ -138,13 +140,25 @@ The current progress of the progressBar will be returned.
 
 `android:indeterminate` – enables the progress bar to indeterminate mode takes only two values true or false
 
-**example:** android:indeterminate  = “true” or “false”
+**example:** 
+```XML
+<ProgressBar
+...
+
+android:indeterminate  = “true” or “false”/>
+```
 
 ***
 
 `android:max` – sets the max value for the progress bar
 
-**example:** `android:max = “25”`
+**example:** 
+
+```XML
+<ProgressBar
+...
+android:max = “25”/>
+```
 
 Then the max value would display 25 instead of the default value 100
 
@@ -153,7 +167,12 @@ Then the max value would display 25 instead of the default value 100
 
 `android:min` - sets the minimum value for the progress bar
 
-**example:** `android:min = “22”`
+**example:** 
+```XML
+<ProgressBar
+...
+android:min = “22”/>
+```
 
 Then the minimum value would be 22 instead of the default value 0 
 
@@ -161,7 +180,13 @@ Then the minimum value would be 22 instead of the default value 0
 
 `android:progress` – sets the progress value between 0 and a max value
 
-**example:** `android:progress = “65”`
+**example:** 
+
+```XML
+<ProgressBar
+...
+android:progress = “65”/>
+```
 
 Then the progress displayed will be 0 – 65 instead of the default value 0 – 100
 
