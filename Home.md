@@ -7,16 +7,32 @@ ProgressBar is a component in Android Studio that lets you see the progress of a
 The ProgressBar was introduced in API 1 at the very beginning of Android Studio. ProgressBar belongs to the library android.widget.ProgressBar. 
 
 # Major methods
-Progress Bars can be used in **XML** or the **Java** code. For **XML** you would use this to create a progress bar:
+Progress Bars can be used in **XML** or the **Java** code. For **XML** you would use this to create a indeterminate progress bar:
 
-`<ProgressBar 
+```XML
+<ProgressBar 
 android:id="@+id/progressBar" 
 android:layout_width="wrap_content"   
-android:layout_height="wrap_content"/>`
+android:layout_height="wrap_content"/>
+```
+
+To create a determinate progress bar you would use this code:
+
+```XML
+<ProgressBar
+      android:id="@+id/determinateBar"
+      style="@android:style/Widget.ProgressBar.Horizontal"
+      android:layout_width="wrap_content"
+      android:layout_height="wrap_content"
+      android:progress="25"/>
+```
+
 
 **In the Java code:**
 
-`ProgressBar(Context context)`
+```Java
+ProgressBar(Context context);
+```
 
 These two can either be used to create a progress bar on the screen.
 Other methods that are often used are:
@@ -27,11 +43,12 @@ Other methods that are often used are:
 
 **example:** 
 
-`ProgressBar progressBar;`
+```Java
 
-`progressBar = (ProgressBar) findViewbyId(R.id.progressBar);`
-
-`progressBar.getMax();`
+ProgressBar progressBar;
+progressBar = (ProgressBar) findViewbyId(R.id.progressBar);
+progressBar.getMax();
+```
 
 The maximum value will be returned. The default value is 100.
 
@@ -41,11 +58,11 @@ The maximum value will be returned. The default value is 100.
 
 **Example:**
 
-`ProgressBar progressBar;`
-
-`progressBar = (ProgressBar) findViewbyId(R.id.progressBar);`
-
-`progressBar.getMin();`
+```Java
+ProgressBar progressBar;
+progressBar = (ProgressBar) findViewbyId(R.id.progressBar);
+progressBar.getMin();
+```
 
 The minimum value will be returned. The default value is 0.
 
@@ -55,29 +72,30 @@ The minimum value will be returned. The default value is 0.
 
 **Example:**
 
-`ProgressBar progressBar;`
-`int max= 70;`
+```Java
+ProgressBar progressBar;
+int max= 70;
 
-`progressBar = (ProgressBar) findViewbyId(R.id.progressBar);`
-
-`progressBar.setMax(max);`
+progressBar = (ProgressBar) findViewbyId(R.id.progressBar);
+progressBar.setMax(max);
+```
 
 Then the maximum value returned for the progressBar will be 70.
 
 
 ***
 
-
 `setMin(int min)` – sets the minimum value for the progress bar where its starts at
 
 **Example:**
 
-`ProgressBar progressBar;`
-`int min= 20;`
+```Java
+ProgressBar progressBar;
+int min= 20;
 
-`progressBar = (ProgressBar) findViewbyId(R.id.progressBar);`
-
-`progressBar.setMin(min);`
+progressBar = (ProgressBar) findViewbyId(R.id.progressBar);
+progressBar.setMin(min);
+```
 
 The minimum value will be set to 20.
 
