@@ -202,7 +202,9 @@ The methods used for **Java** are:
 
 `progressBar.getMax()` - This method was used to call the maximum value and display it in a TextView for the UI to show the progress taken
 
-**API Reference**
+# API Reference
 
 Link used: [ProgressBar page on Android Website ](https://developer.android.com/reference/android/widget/ProgressBar.html)
+
+
 
