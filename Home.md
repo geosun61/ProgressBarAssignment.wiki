@@ -157,6 +157,6 @@ The methods used for **Java** are:
 
 `progressBar.setProgress(progressStatus)` - This method was used to set the progress in a loop each time it looped it added 1 to the progressStatus
 
-`progressBar.getMax()` 
+`progressBar.getMax()` - This method was used to call the maximum value and display it in a TextView for the UI to show the progress taken
 
 
