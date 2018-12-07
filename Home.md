@@ -1,10 +1,10 @@
-Welcome to the ProgressBarAssignment wiki!
+Welcome to the ProgressBar Blog wiki!
 
 # Introduction
-ProgressBar is a component in Android Studio that lets you see the progress of a certain operation. There are two ways the ProgressBar works the first way is the indeterminate and the second is the determinate. Indeterminate is used when you do not know how long an operation will take and determinate is used when you know how long an operation takes. The progress bar is used for user interface to show the progress of an operation. 
+ProgressBar is a component in Android Studio that lets you see the progress of a certain operation. It is a simple implementation into your project. There are two ways the ProgressBar works the first way is the indeterminate and the second is the determinate. Indeterminate is used when you do not know how long an operation will take and determinate is used when you know how long an operation takes. The progress bar is used for user interface to show the progress of an operation. The two modes are used to show the user how long they have to wait until the process is done. 
 
 # History
-The ProgressBar was introduced in API 1 at the very beginning of Android Studio. ProgressBar belongs to the library android.widget.ProgressBar. 
+The ProgressBar was introduced in API 1 at the very beginning of Android Studio. ProgressBar belongs to the library android.widget.ProgressBar, which derives from android.view.View, which derives from java.land.object. 
 
 # Major methods
 Progress Bars can be used in **XML** or the **Java** code. For **XML** you would use this to create a indeterminate progress bar:
